@@ -1,0 +1,34 @@
+[
+  {
+    "act_code": "bns",
+    "act_name": "Bharatiya Nyaya Sanhita, 2023",
+    "section_number": "303",
+    "title": "Theft",
+    "description": "Whoever, intending to take dishonestly any movable property out of the possession of any person without that person's consent, moves that property in order to such taking, is said to commit theft.",
+    "ipc_equivalent": "Section 378 IPC"
+  },
+  {
+    "act_code": "bnss",
+    "act_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "section_number": "35",
+    "title": "When police may arrest without warrant",
+    "description": "Any police officer may without an order from a Magistrate and without a warrant, arrest any person who commits, in the presence of a police officer, a cognizable offence.",
+    "ipc_equivalent": "Section 41 CrPC"
+  },
+  {
+    "act_code": "constitution",
+    "act_name": "Constitution of India",
+    "section_number": "14",
+    "title": "Equality before law",
+    "description": "The State shall not deny to any person equality before the law or the equal protection of the laws within the territory of India.",
+    "ipc_equivalent": null
+  },
+  {
+    "act_code": "it_act",
+    "act_name": "Information Technology Act, 2000",
+    "section_number": "66B",
+    "title": "Punishment for dishonestly receiving stolen computer resource or communication device",
+    "description": "Whoever dishonestly or fraudulently receives or retains any stolen computer resource or communication device shall be punished with imprisonment or fine.",
+    "ipc_equivalent": "Section 411 IPC"
+  }
+]
