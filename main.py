@@ -1,3 +1,4 @@
+import os
 from fastapi import FastAPI, HTTPException, Depends, Security, Query
 from fastapi.security import APIKeyHeader
 from pydantic import BaseModel
@@ -41,7 +42,7 @@ def get_db():
 # 2. SECURITY SETUP (API KEY)
 # ==========================================
 # Define your secret API Key (in real apps, store this in environment variables)
-API_KEY = "nyaya_secret_key_123"
+API_KEY = os.getenv("NYAYA_API_KEY")
 API_KEY_NAME = "X-API-Key"
 
 api_key_header = APIKeyHeader(name=API_KEY_NAME, auto_error=False)
@@ -49,13 +50,19 @@ api_key_header = APIKeyHeader(name=API_KEY_NAME, auto_error=False)
 
 def verify_api_key(api_key: str = Security(api_key_header)):
     """Dependency that checks if the caller provided the correct API Key."""
+    if not API_KEY:
+        raise HTTPException(
+            status_code=503,
+            detail="API write access is not configured.",
+        )
+
     if api_key == API_KEY:
         return api_key
+
     raise HTTPException(
         status_code=403,
         detail="Forbidden: Invalid or missing API Key in 'X-API-Key' header",
     )
-
 
 # ==========================================
 # 3. SCHEMAS
