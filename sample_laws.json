@@ -2,6 +2,38 @@
   {
     "act_code": "bns",
     "act_name": "Bharatiya Nyaya Sanhita, 2023",
+    "section_number": "103",
+    "title": "Punishment for Murder",
+    "description": "Whoever commits murder shall be punished with death or imprisonment for life, and fine.",
+    "ipc_equivalent": "Section 302 IPC"
+  },
+  {
+    "act_code": "bns",
+    "act_name": "Bharatiya Nyaya Sanhita, 2023",
+    "section_number": "115",
+    "title": "Voluntarily causing hurt",
+    "description": "Whoever voluntarily causes hurt shall be punished with imprisonment or fine.",
+    "ipc_equivalent": "Section 323 IPC"
+  },
+  {
+    "act_code": "constitution",
+    "act_name": "Constitution of India",
+    "section_number": "21",
+    "title": "Protection of Life and Personal Liberty",
+    "description": "No person shall be deprived of his life or personal liberty except according to procedure established by law.",
+    "ipc_equivalent": null
+  },
+  {
+    "act_code": "it_act",
+    "act_name": "Information Technology Act, 2000",
+    "section_number": "66D",
+    "title": "Punishment for cheating by personation by using computer resource",
+    "description": "Whoever, by means of any communication device or computer resource cheats by personation, shall be punished with imprisonment of either description for a term which may extend to three years and shall also be liable to fine which may extend to one lakh rupees.",
+    "ipc_equivalent": "Section 419 IPC"
+  },
+  {
+    "act_code": "bns",
+    "act_name": "Bharatiya Nyaya Sanhita, 2023",
     "section_number": "303",
     "title": "Theft",
     "description": "Whoever, intending to take dishonestly any movable property out of the possession of any person without that person's consent, moves that property in order to such taking, is said to commit theft.",
@@ -30,5 +62,13 @@
     "title": "Punishment for dishonestly receiving stolen computer resource or communication device",
     "description": "Whoever dishonestly or fraudulently receives or retains any stolen computer resource or communication device shall be punished with imprisonment or fine.",
     "ipc_equivalent": "Section 411 IPC"
+  },
+  {
+    "act_code": "bns",
+    "act_name": "Bharatiya Nyaya Sanhita, 2023",
+    "section_number": "318",
+    "title": "Cheating",
+    "description": "Whoever, by deceiving any person, fraudulently or dishonestly induces the person so deceived to deliver any property to any person, or to consent that any person shall retain any property, commits cheating.",
+    "ipc_equivalent": "Section 415 IPC"
   }
 ]
